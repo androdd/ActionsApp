@@ -1,13 +1,10 @@
 {
   "name": "actions-app",
   "private": true,
-  "workspaces": [
-    "backend",
-    "frontend"
-  ],
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
-    "dev": "concurrently -n backend,frontend \"npm run dev -w backend\" \"npm run dev -w frontend\"",
-    "build": "npm run build --workspaces"
+    "dev": "concurrently -n backend,frontend \"pnpm --filter backend dev\" \"pnpm --filter frontend dev\"",
+    "build": "pnpm -r build"
   },
   "devDependencies": {
     "concurrently": "^10.1.0"

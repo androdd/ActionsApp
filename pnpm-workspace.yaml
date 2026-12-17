@@ -1,0 +1,7 @@
+packages:
+  - backend
+  - frontend
+
+# esbuild works without its install script, which only speeds up its CLI.
+allowBuilds:
+  esbuild: false
