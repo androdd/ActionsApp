@@ -4,9 +4,11 @@
   "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "concurrently -n backend,frontend \"pnpm --filter backend dev\" \"pnpm --filter frontend dev\"",
+    "lint": "oxlint --deny-warnings",
     "build": "pnpm -r build"
   },
   "devDependencies": {
-    "concurrently": "^10.1.0"
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.98.0"
   }
 }

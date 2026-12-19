@@ -10,4 +10,5 @@ pnpm dev
 Open http://localhost:5173. The page shows the response of `GET /api/hello`,
 served by the backend on port 3001 and proxied by Vite in development.
 
-`pnpm build` type-checks and builds both packages.
+`pnpm lint` checks the code with Oxlint, and `pnpm build` type-checks and
+builds both packages.
